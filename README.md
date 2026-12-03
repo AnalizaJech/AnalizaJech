@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Analiza Jech — diseño y desarrollo de experiencias digitales" width="100%">
 
-# Jorge Enrique Cáceres Hernández
+# Analiza Jech
 
 **Desarrollo frontend · Diseño UX/UI**
 
